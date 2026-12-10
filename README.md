@@ -1,75 +1,123 @@
-<h1 align="center">Mohamed Abdirahman Warsame</h1>
+ <div align="center">
 
-<h3 align="center">B.Tech Computer Science & Communication Engineering | AI Systems & Full-Stack Engineer</h3>
+# Mohamed Abdirahman Warsame
 
-<p align="center">
-  <b>Founder, HIRGAL</b> | Computer Vision & Security Tools | Python, TypeScript & React Developer
-</p>
+### B.Tech Computer Science & Communication Engineering | AI Systems & Full-Stack Developer
 
-<p align="center">
-  📍 India | Focus: AI Vision Pipelines, Agent Workflows & Secure Backends
-</p>
+**Founder of HIRGAL** · AI Engineering · Computer Vision · Backend Architecture
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-abdirahman-warsame/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:zapiryre@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://mohamedabdirahman.dev/"><img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio"></a>
-  <a href="https://github.com/ODAY8"><img src="https://img.shields.io/badge/GITHUB-FF9800?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
+📍 India · Building intelligent software, AI-powered applications, and secure digital systems.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ODAY8&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views">
-</p>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-abdirahman-warsame/)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zapiryre@gmail.com)
+[![Portfolio](https://img.shields.io/badge/LIVE_PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamedabdirahman.dev/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ODAY8)
 
-<img src="assets/divider.svg" alt="" width="100%">
+![Profile Views](https://komarev.com/ghpvc/?username=ODAY8&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
+
+</div>
+
+---
 
 ## About
 
-I build AI-assisted software: computer-vision pipelines, security tools, and full-stack products. I like taking a real problem, understanding the system behind it, and shipping a working version. Python and TypeScript on most projects, FastAPI or Flask on the backend, React on the front.
+I'm a Computer Science student at **KIIT University**, focused on building intelligent software systems and practical technology solutions.
 
-Based in India, studying at **KIIT University**. Working toward becoming an **AI Systems Engineer**.
+My work combines AI engineering, computer vision, backend development, and full-stack application development. I enjoy designing systems from the ground up, developing APIs, integrating AI models, and turning ideas into working products.
 
-<img src="assets/divider.svg" alt="" width="100%">
+**My engineering interests:**
+- Artificial Intelligence & Computer Vision
+- AI Agents and Workflow Automation
+- Backend Systems & API Architecture
+- Full-Stack Application Development
+- Cybersecurity & Digital Safety
+- Database Design and Cloud Infrastructure
 
-## Currently
+---
 
-|   | Role | What it is |
-|:--|:-----|:-----------|
-| 🎓 | **B.Tech Student**, KIIT University | Computer Science & Communication Engineering |
-| 🟢 | **Founder**, HIRGAL | A technology community making AI, coding, and digital safety more accessible |
-| 🛠️ | **Building** | AI vision pipelines, agent workflows, and secure backend systems |
+## Currently Building
 
-<img src="assets/divider.svg" alt="" width="100%">
+| Project / Role | Description |
+|:---|:---|
+| 🌍 **HIRGAL — Founder** | Building a technology community focused on making AI, coding, digital safety, and opportunities more accessible to young people. |
+| 🤖 **AI Systems** | Exploring intelligent AI applications, computer vision pipelines, and agent-based workflows. |
+| 🛠️ **Software Engineering** | Building scalable applications, secure APIs, and production-oriented backend systems. |
 
-## Featured Projects
+---
 
-| Project | What it does | Built with | Links |
-|:--------|:-------------|:-----------|:------|
-| **EdgePilot AI** | Browser-based safety-monitoring prototype. Samples webcam frames or uploads, uses Gemini Vision to detect safety events, scores risk with a deterministic rules engine, and uses Groq to write operator explanations and actions. Built at the AI Infra Summit Hackathon 2026. | `Python` `FastAPI` `Gemini` `Groq` `React` `TypeScript` | [Demo](https://edgepilot-ai-wk15.vercel.app/) · [Code](https://github.com/ODAY8/edgepilot-ai) |
-| **FoodRescue** | Full-stack platform connecting surplus-food donors with NGOs and shelters. AI-assisted expiry prediction and image recognition, QR-verified handover, inventory management, scheduled donations, and an English/Hindi interface. | `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma` `Groq` | [Live Demo](https://www.foodrescue.cfd/) · [Code](https://github.com/ODAY8/Food-Rescue-Donation-Platform) |
-<!-- TODO: add EverKeep, HandOver, FoodRescue rows after each repo is verified -->
+## Hackathons & Featured Projects
 
-<img src="assets/divider.svg" alt="" width="100%">
+| Project & Repository | Engineering Solution & Technical Impact |
+|:---|:---|
+| **EdgePilot AI** · [Repository](https://github.com/ODAY8/edgepilot-ai) · [Live Demo](https://edgepilot-ai-wk15.vercel.app/) | AI-powered safety monitoring prototype using webcam analysis, Gemini Vision, deterministic risk scoring, and Groq-generated operator explanations. Built for AI Infra Summit Hackathon 2026. |
+| **FoodRescue** · [Repository](https://github.com/ODAY8/Food-Rescue-Donation-Platform) · [Live Demo](https://www.foodrescue.cfd/) | Full-stack food donation platform connecting donors with NGOs and shelters. Includes AI-assisted expiry prediction, image recognition, QR-verified handovers, and inventory management. |
 
-## Stack
+---
 
-<img src="assets/tech-marquee.svg" alt="Python, TypeScript, FastAPI, Flask, React, SQLite, Google Gemini, Groq" width="100%">
+## Tech Stack & Systems Engineering
 
-<img src="assets/divider.svg" alt="" width="100%">
+**Backend Architecture & APIs**
 
-## Contribution snake
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ODAY8/ODAY8/output/snake-dark.svg">
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/ODAY8/ODAY8/output/snake.svg">
-  </picture>
-</p>
+**Artificial Intelligence & Machine Learning**
 
-<img src="assets/divider.svg" alt="" width="100%">
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-### Building something with AI, software, or security?
+**Frontend & Application Development**
 
-**zapiryre@gmail.com** · [LinkedIn](https://www.linkedin.com/in/mohamed-abdirahman-warsame/) · [Portfolio](https://mohamedabdirahman.dev/)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-Open to software engineering, AI, full-stack, and collaborative opportunities.
+**Databases & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## Education
+
+**Bachelor of Technology (B.Tech)**
+
+Computer Science & Communication Engineering (CSCE)
+
+KIIT University · India
+
+---
+
+## GitHub Contributions
+
+<div align="center">
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/ODAY8/ODAY8/output/snake-dark.svg)
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Build Something Meaningful.
+
+Interested in AI engineering, software development, cybersecurity, and building technology that solves real-world problems.
+
+**Contact:** [zapiryre@gmail.com](mailto:zapiryre@gmail.com)
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-abdirahman-warsame/) · [Portfolio](https://mohamedabdirahman.dev/) · [GitHub](https://github.com/ODAY8)
+
+</div>

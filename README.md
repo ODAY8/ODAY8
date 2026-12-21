@@ -1,58 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohamed Abdirahman Warsame - Software and AI Engineer, open to work" xmlns:c2pa="http://c2pa.org/manifest">
-<defs>
-<clipPath id="c"><rect width="1200" height="320" rx="18"/></clipPath>
-<pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".09"/></pattern>
-</defs>
-<style>
-text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
-.fl{animation:fl 6s ease-in-out infinite}
-@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.sp{transform-box:fill-box;transform-origin:center;animation:sp 40s linear infinite}
-@keyframes sp{to{transform:rotate(360deg)}}
-.dr{stroke-dasharray:260;animation:dr 1.6s ease-out both}
-@keyframes dr{from{stroke-dashoffset:260}}
-.nd{transform-box:fill-box;transform-origin:center;animation:pp .7s cubic-bezier(.3,1.6,.5,1) both}
-@keyframes pp{from{opacity:0;transform:scale(.4)}}
-.rl{opacity:0;animation:cy 12s infinite}
-@keyframes cy{0%{opacity:0;transform:translateY(10px)}4%,30%{opacity:1;transform:translateY(0)}34%,100%{opacity:0;transform:translateY(-6px)}}
-.pu{transform-box:fill-box;transform-origin:center;animation:pu 1.8s ease-out infinite}
-@keyframes pu{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(3)}}
-.in{animation:in .9s ease-out both}
-@keyframes in{from{opacity:0;transform:translateY(14px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.rl{opacity:0}.r1{opacity:1}}
-</style>
-<g clip-path="url(#c)">
-<rect width="1200" height="320" fill="#0B1B3A"/>
-<rect width="1200" height="320" fill="url(#d)"/>
-<g class="fl"><circle cx="1160" cy="22" r="66" fill="#F2A33A" fill-opacity=".92"/></g>
-<circle class="sp" cx="1000" cy="170" r="125" fill="none" stroke="#fff" stroke-opacity=".16" stroke-dasharray="3 9"/>
-<circle cx="1000" cy="170" r="80" fill="none" stroke="#fff" stroke-opacity=".1"/>
-<g stroke="#fff" stroke-opacity=".3" stroke-width="1.5">
-<line class="dr" x1="1000" y1="170" x2="900" y2="92" style="animation-delay:.3s"/>
-<line class="dr" x1="1000" y1="170" x2="1090" y2="100" style="animation-delay:.5s"/>
-<line class="dr" x1="1000" y1="170" x2="1110" y2="214" style="animation-delay:.7s"/>
-<line class="dr" x1="1000" y1="170" x2="920" y2="246" style="animation-delay:.9s"/>
-</g>
-<circle class="nd" cx="900" cy="92" r="18" fill="#DCE8FB" style="animation-delay:.6s"/>
-<circle class="nd" cx="1090" cy="100" r="22" fill="#FBE3BF" style="animation-delay:.8s"/>
-<circle class="nd" cx="1110" cy="214" r="18" fill="#D9EFE3" style="animation-delay:1s"/>
-<circle class="nd" cx="920" cy="246" r="22" fill="#E9DEF7" style="animation-delay:1.2s"/>
-<circle class="nd" cx="1012" cy="52" r="10" fill="#fff" fill-opacity=".65" style="animation-delay:1.4s"/>
-<circle class="nd" cx="1010" cy="292" r="10" fill="#fff" fill-opacity=".65" style="animation-delay:1.5s"/>
-<circle class="pu" cx="1000" cy="170" r="30" fill="#F2A33A"/>
-<circle cx="1000" cy="170" r="30" fill="#F2A33A"/>
-<text x="1000" y="178" text-anchor="middle" font-size="21" font-weight="700" fill="#0B1B3A">&lt;/&gt;</text>
-<text class="in" x="64" y="92" font-size="22" fill="#FBD38D" font-weight="600" style="animation-delay:.1s">Hi, I'm</text>
-<text class="in" x="64" y="152" font-size="48" font-weight="700" fill="#FFFFFF" style="animation-delay:.25s">Mohamed Abdirahman Warsame</text>
-<text class="rl r1" x="64" y="206" font-size="28" fill="#B8C4DA" style="animation-delay:0s">Software Engineer</text>
-<text class="rl" x="64" y="206" font-size="28" fill="#B8C4DA" style="animation-delay:4s">AI Engineer</text>
-<text class="rl" x="64" y="206" font-size="28" fill="#B8C4DA" style="animation-delay:8s">Backend &amp; Full-Stack Developer</text>
-<text class="in" x="64" y="242" font-size="19" fill="#8FA3C4" style="animation-delay:.5s">Building technology and digital opportunities for Somalia</text>
-<g class="in" style="animation-delay:.7s">
-<rect x="64" y="262" width="168" height="36" rx="18" fill="#0F3D27" stroke="#1FA064"/>
-<circle class="pu" cx="86" cy="280" r="5" fill="#3FCF8E"/>
-<circle cx="86" cy="280" r="5" fill="#3FCF8E"/>
-<text x="102" y="286" font-size="16" font-weight="600" fill="#D1FAE5">Open to work</text>
-</g>
-</g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ZmM5YTJiOC05NWJkLTRkMWEtODcxZi02OWVkNzY5YmRhNTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBwvMnY8DEKHt9PBoAgl3CoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkZDEwMjYyZS03OTlhLTQwZTItOGU0Ny1jOWJjN2UzMTYwZmNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNokDs/IqmEB7NnH7neGfkTRQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtzObDLRE+Ay+obf0Uyo0K4Ws1jyPsLUfwYn3lfIxG92kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLF7Lu/xN9cQ/Pu4SISpOpEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKer1o2nq1aAMc6pug9QHUg6M1FsMduvwI77JVUPGQQAZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRDSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdmYzlhMmI4LTk1YmQtNGQxYS04NzFmLTY5ZWQ3NjliZGE1NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJjMjBmN2Q1LWYwNmEtNDZlMS1iOTk2LTk1YzMzZWY1MmU5MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC3M5sMtET4DL6ht/RTKjQrhazWPI+wtR/BifeV8jEb3aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggZlzenGiEMhMepiWQ8Htbt5dqnRZJSA7OVbnQx8uoGjOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggiUxlZMG1Jc/KWCF7tryIFp1+IWp1gXfEGMcixuwd2e90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAR/UMt5NDCw9CBv+llaFshHcfAF8BYom7jRjTctTSGhLvI68P6quYBxno7K1uQVdZp1Cm6ko3iN6bZFlef4Dsk=</c2pa:manifest></metadata></svg>
+<h1 align="center">Mohamed Abdirahman Warsame</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Software%20Engineer-0B1B3A?style=for-the-badge" alt="Software Engineer">
+  <img src="https://img.shields.io/badge/AI%20Engineer-F2A33A?style=for-the-badge&labelColor=F2A33A" alt="AI Engineer">
+  <img src="https://img.shields.io/badge/Backend%20%26%20Full--Stack-0B1B3A?style=for-the-badge" alt="Backend and Full-Stack">
+</p>
+
+<p align="center"><i>Building technology and digital opportunities for Somalia 🇸🇴</i></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20work-1a7f37?style=for-the-badge" alt="Open to work">
+  <a href="https://www.linkedin.com/in/mohamed-abdirahman-warsame/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:zapiryre@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/ODAY8?tab=followers"><img src="https://img.shields.io/github/followers/ODAY8?style=for-the-badge&logo=github&label=Followers&color=0B1B3A" alt="GitHub followers"></a>
+</p>
+
+---
+
+> [!TIP]
+> **Open to work** in Software Engineering, Backend, Full-Stack and AI Engineering. Reach me by [email](mailto:zapiryre@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/mohamed-abdirahman-warsame/).
+
+## 👋🏾 About me
+
+I'm a Software Engineer passionate about building innovative applications, exploring Artificial Intelligence, and solving real-world problems through technology.
+
+My experience and interests span **Software Engineering**, **Backend Development**, **Full-Stack Development**, and **AI Engineering**.
+
+## 🛠️ Tech stack
+
+**Languages & frameworks**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Data & DevOps**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+
+## 🤖 AI engineering
+
+I build with LLMs, AI agents and RAG (Retrieval-Augmented Generation). A typical RAG pipeline with the tools I work with:
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0B1B3A','primaryTextColor':'#ffffff','primaryBorderColor':'#F2A33A','lineColor':'#F2A33A','fontFamily':'Segoe UI, Arial'}}}%%
+flowchart LR
+    A["Documents"] --> B["Chunk and embed<br/>OpenAI Embeddings"]
+    B --> C[("ChromaDB")]
+    Q["User question"] --> R["Retriever<br/>LangChain"]
+    C --> R
+    R --> L["LLM<br/>Gemini / Groq / Ollama"]
+    L --> X["Grounded answer"]
+    style X fill:#F2A33A,color:#0B1B3A,stroke:#F2A33A
+```
+
+<details>
+<summary><b>AI tools I use</b></summary>
+
+<br>
+
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![OpenAI Embeddings](https://img.shields.io/badge/OpenAI%20Embeddings-412991?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+
+</details>
+
+## 🚀 What I've built
+
+Projects across:
+
+- **AI infrastructure**
+- **Cybersecurity**
+- **Student productivity**
+- **Digital platforms**
+- **Interactive 3D medical education**
+
+## 🌍 What drives me
+
+I want to use AI and software to create meaningful solutions, expand access to digital opportunities, and contribute to technological development in Somalia.
+
+My long-term vision is to become an accomplished Software and AI Engineer, build impactful products, and create technology-driven opportunities for communities.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0B1B3A','primaryTextColor':'#ffffff','primaryBorderColor':'#F2A33A','lineColor':'#F2A33A','fontFamily':'Segoe UI, Arial'}}}%%
+flowchart LR
+    A["Software<br/>Engineer"] --> B["AI<br/>Engineer"] --> C["Impactful<br/>products"] --> D["Opportunities<br/>for communities"]
+    style D fill:#F2A33A,color:#0B1B3A,stroke:#F2A33A
+```
+
+---
+
+<h2 align="center">🤝 Let's build something together</h2>
+
+<p align="center">Hiring, building with AI, or working on technology for Somalia? I'd like to hear from you.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-abdirahman-warsame/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:zapiryre@gmail.com"><img src="https://img.shields.io/badge/zapiryre@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>

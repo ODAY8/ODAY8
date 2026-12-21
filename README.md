@@ -10,7 +10,7 @@
  
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20work-1a7f37?style=for-the-badge" alt="Open to work">
-  <a href="https://www.linkedin.com/in/mohamed-abdirahman-warsame/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href=<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:zapiryre@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/ODAY8?tab=followers"><img src="https://img.shields.io/github/followers/ODAY8?style=for-the-badge&logo=github&label=Followers&color=0B1B3A" alt="GitHub followers"></a>
 </p>

@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Software%20Engineer-0B1B3A?style=for-the-badge" alt="Software Engineer">
   <img src="https://img.shields.io/badge/AI%20Engineer-F2A33A?style=for-the-badge&labelColor=F2A33A" alt="AI Engineer">
-  <img src="https://img.shields.io/badge/Backend%20%26%20Full--Stack-0B1B3A?style=for-the-badge" alt="Backend and Full-Stack">
+  <img src="https://img.shields.io/badge/Backend%20%26%20Full--Stack-0B1B3A?style=for-the-badge" alt="Backend">
 </p>
  
 <p align="center"><i>…contribute to technological development worldwide.</i></p>

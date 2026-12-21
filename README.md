@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Backend%20%26%20Full--Stack-0B1B3A?style=for-the-badge" alt="Backend and Full-Stack">
 </p>
  
-<p align="center"><i>Building technology and digital opportunities for Somalia 🇸🇴</i></p>
+<p align="center"><i>…contribute to technological development worldwide.</i></p>
  
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20work-1a7f37?style=for-the-badge" alt="Open to work">
